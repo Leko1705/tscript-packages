@@ -1,0 +1,12 @@
+{
+  "name": "colors",
+  "owners": ["Leko1705"],
+  "versions": {
+    "0.1.0": {
+      "url": "https://github.com/tscript-packages-org/colors/archive/refs/tags/v0.1.0.zip",
+      "sha256": "fdb0c16c45769bd91c4686e7a60bd85834fe3d65506a2a486394cecae1c042ef",
+      "dependencies": {},
+      "natives": false
+    }
+  }
+}
