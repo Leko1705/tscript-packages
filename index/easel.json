@@ -1,0 +1,12 @@
+{
+  "name": "easel",
+  "owners": ["Leko1705"],
+  "versions": {
+    "0.1.0": {
+      "url": "https://github.com/tscript-packages-org/easel/archive/refs/tags/v0.1.0.zip",
+      "sha256": "786e26ff59fcf9cb1f87a9931ae9282d40c9524b652385365e2cab853a6b1df7",
+      "dependencies": {},
+      "natives": false
+    }
+  }
+}
